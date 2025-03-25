@@ -18,8 +18,6 @@
 
 <details>
 <summary><h2>🚨 트러블 슈팅</h2></summary>
-</details>
-
 <details>
 <summary>김도연</summary>
 <li><a href= "" ></a></li>
@@ -27,6 +25,9 @@
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
 </details>
+</details>
+
+
 <details>
 <summary>도민준</summary>
 <li><a href= "" ></a></li>
