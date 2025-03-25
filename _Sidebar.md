@@ -16,10 +16,13 @@
 <li><a href= "" > 2025. 03. 24. 스크럼</a></li>
 </details>
 
+### 🚨 트러블 슈팅
 <details>
-<summary>🚨 트러블 슈팅</summary>
-<li><a href= "" >김도연</a></li>
+<summary>김도연</summary>
+<li><a href= "" ></a></li>
 <li><a href= "" >도민준</a></li>
 <li><a href= "" >신승재</a></li>
 <li><a href= "" >심근웅</a></li>
+
+<summary>도민준</summary>
 </details>
