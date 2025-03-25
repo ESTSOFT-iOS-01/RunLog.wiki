@@ -2,8 +2,8 @@
 [런로그 위키 가이드](https://github.com/ESTSOFT-iOS-01/RunLog/wiki/RunLog-Wiki-Guide)
 
 <details>
-<summary>📁 프로젝트 문서</summary>
-
+<summary>📅 데일리 스크럼</summary>
+- <a href= "" > 2025. 03. 25. 스크럼</a>
 - [[소개서|Project-Intro]]
 - [[설계 문서|Design-Doc]]
 - [[API 명세|API-Spec]]
