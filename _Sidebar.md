@@ -17,10 +17,5 @@
 </details>
 
 <details>
-<summary>🛠 사용법</summary>
-
-- [[설치 방법|Install]]
-- [[실행 방법|Run]]
-- [[문제 해결|Troubleshooting]]
-
+<summary>🚨 트러블 슈팅</summary>
 </details>
