@@ -18,7 +18,6 @@
 
 <details>
 <summary><h1>🚨 트러블 슈팅</h1></summary>
-
 <details>
 <summary><strong>김도연</strong></summary>
 <li><a href= "" ></a></li>
