@@ -2,7 +2,7 @@
 [런로그 위키 가이드](https://github.com/ESTSOFT-iOS-01/RunLog/wiki/RunLog-Wiki-Guide)
 
 <details>
-<summary>📅 데일리 스크럼</summary>
+<summary><h1>📅 데일리 스크럼</h1></summary>
 <li><a href= "" > 2025. 03. 14. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 15. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 16. 스크럼</a></li>
