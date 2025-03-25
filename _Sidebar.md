@@ -17,7 +17,7 @@
 </details>
 
 <details>
-<summary>### 🚨 트러블 슈팅</summary>
+<summary><h2>🚨 트러블 슈팅</h2></summary>
 </details>
 
 <details>
