@@ -3,8 +3,9 @@
 
 <details>
 <summary>📅 데일리 스크럼</summary>
-<li><a href= "" > 2025. 03. 24. 스크럼</a></li>
-<li><a href= "" > 2025. 03. 24. 스크럼</a></li>
+<li><a href= "" > 2025. 03. 14. 스크럼</a></li>
+<li><a href= "" > 2025. 03. 15. 스크럼</a></li>
+<li><a href= "" > 2025. 03. 16. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 17. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 18. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 19. 스크럼</a></li>
@@ -13,11 +14,6 @@
 <li><a href= "" > 2025. 03. 22. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 23. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 24. 스크럼</a></li>
-
-- [[소개서|Project-Intro]]
-- [[설계 문서|Design-Doc]]
-- [[API 명세|API-Spec]]
-
 </details>
 
 <details>
