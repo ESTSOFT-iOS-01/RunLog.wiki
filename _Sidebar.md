@@ -18,4 +18,8 @@
 
 <details>
 <summary>🚨 트러블 슈팅</summary>
+<li><a href= "" >김도연</a></li>
+<li><a href= "" >도민준</a></li>
+<li><a href= "" >신승재</a></li>
+<li><a href= "" >심근웅</a></li>
 </details>
