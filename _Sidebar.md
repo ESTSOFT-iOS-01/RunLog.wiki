@@ -2,10 +2,19 @@
 [런로그 위키 가이드](https://github.com/ESTSOFT-iOS-01/RunLog/wiki/RunLog-Wiki-Guide)
 
 <details>
-<summary>
-데일리 스크럼
-</summay>
-<ul>
-<li><a href="">2025. 03. 25 스크럼</a></li>
-</ul>
+<summary>📁 프로젝트 문서</summary>
+
+- [[소개서|Project-Intro]]
+- [[설계 문서|Design-Doc]]
+- [[API 명세|API-Spec]]
+
+</details>
+
+<details>
+<summary>🛠 사용법</summary>
+
+- [[설치 방법|Install]]
+- [[실행 방법|Run]]
+- [[문제 해결|Troubleshooting]]
+
 </details>
