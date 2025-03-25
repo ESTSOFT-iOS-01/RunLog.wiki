@@ -20,9 +20,9 @@
 <details>
 <summary>김도연</summary>
 <li><a href= "" ></a></li>
-<li><a href= "" >도민준</a></li>
-<li><a href= "" >신승재</a></li>
-<li><a href= "" >심근웅</a></li>
+<li><a href= "" ></a></li>
+<li><a href= "" ></a></li>
+<li><a href= "" ></a></li>
 </details>
 <details>
 <summary>도민준</summary>
