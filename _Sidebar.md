@@ -3,7 +3,7 @@
 
 <details>
 <summary><h1>📅 데일리 스크럼</h1></summary>
-<li><a href= "" > 2025. 03. 14. 스크럼</a></li>
+<li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2025.-03.-14-(%EA%B8%88)" > 2025. 03. 14. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 15. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 16. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 17. 스크럼</a></li>
