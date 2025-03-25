@@ -7,7 +7,7 @@
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2025.-03.-15-(%ED%86%A0)" > 2025. 03. 15. 스크럼</a></li>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2025.-03.-16-(%EC%9D%BC)" > 2025. 03. 16. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 17. 스크럼</a></li>
-<li><a href= "" > 2025. 03. 18. 스크럼</a></li>
+<li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2025.-03.-18-(%ED%99%94)" > 2025. 03. 18. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 19. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 20. 스크럼</a></li>
 <li><a href= "" > 2025. 03. 21. 스크럼</a></li>
