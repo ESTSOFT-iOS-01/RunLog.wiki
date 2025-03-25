@@ -23,6 +23,29 @@
 <li><a href= "" >도민준</a></li>
 <li><a href= "" >신승재</a></li>
 <li><a href= "" >심근웅</a></li>
-
-<summary>도민준</summary>
 </details>
+
+<details>
+<summary>도민준</summary>
+<li><a href= "" ></a></li>
+<li><a href= "" ></a></li>
+<li><a href= "" ></a></li>
+<li><a href= "" ></a></li>
+</details>
+
+<details>
+<summary>신승재</summary>
+<li><a href= "" ></a></li>
+<li><a href= "" ></a></li>
+<li><a href= "" ></a></li>
+<li><a href= "" ></a></li>
+</details>
+
+<details>
+<summary>심근웅</summary>
+<li><a href= "" ></a></li>
+<li><a href= "" ></a></li>
+<li><a href= "" ></a></li>
+<li><a href= "" ></a></li>
+</details>
+
