@@ -28,7 +28,7 @@
 </details>
 
 <details>
-<summary><h2>도민준</h2></summary>
+<summary>도민준</summary>
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
