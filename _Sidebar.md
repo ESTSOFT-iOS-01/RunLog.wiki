@@ -25,9 +25,6 @@
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
 </details>
-</details>
-
-
 <details>
 <summary>도민준</summary>
 <li><a href= "" ></a></li>
@@ -49,4 +46,8 @@
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
 </details>
+</details>
+
+
+
 
