@@ -17,16 +17,16 @@
 </details>
 
 <details>
-<summary><h2>🚨 트러블 슈팅</h2></summary>
+<summary><h1>🚨 트러블 슈팅</h1></summary>
 <details>
-<summary>김도연</summary>
+<summary><h3>김도연</h3></summary>
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
 </details>
 <details>
-<summary>도민준</summary>
+<summary><h2>도민준</h2></summary>
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
