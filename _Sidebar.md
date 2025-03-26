@@ -42,6 +42,7 @@
 <details>
 <summary>심근웅</summary>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-14-디자인-시스템-적용" >디자인 시스템 적용</a></li>
+<li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-2025.-03.-14-CAGradientLayer-%EC%A0%81%EC%9A%A9">여기는 제목</a></li>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-15-이미지를-오른쪽에-가진-버튼-생성" >이미지를 오른쪽에 가진 버튼 생성</a></li>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-17-Publisher-VS-enum-Input-Output" >Publisher VS enum Input/Output</a></li>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-18-행정구역-이름-처리" >행정구역 이름 처리</a></li>
