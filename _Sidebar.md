@@ -35,7 +35,8 @@
 
 <details>
 <summary>신승재</summary>
-<li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-Custom-SegmentedControl" >[트러블슈팅]Custom SegmentedControl</a></li>
+<li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-Custom-SegmentedControl" >[트러블슈팅] Custom SegmentedControl</a></li>
+<li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-Custom-Calendar" >[트러블슈팅] Custom Calendar</a></li>
 </details>
 <details>
 <summary>심근웅</summary>
