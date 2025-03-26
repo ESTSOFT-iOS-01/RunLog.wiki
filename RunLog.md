@@ -3,10 +3,10 @@
 ### 사용자의 야외 운동 데이터를 기반으로 거리, 걸음 수를 측정하고 경로를 시각적으로 표현해줍니다.
 ### 나아가, 이 기록을 바탕으로 무빙트랙 영상을 확인하고 트랙 이미지를 자동 생성해 누구나 쉽게 공유하고 재미를 느낄 수 있는 서비스입니다.
 <div align="center">
-<img src = "https://github.com/user-attachments/assets/156d1cb7-cc1b-46cd-8788-51b7e357f55b" width ="250">
-<img src = "https://github.com/user-attachments/assets/a48ab80b-db70-4587-bf78-7f1683527421" width ="250">
-<img src = "https://github.com/user-attachments/assets/12e53feb-8122-42a7-9133-fc2019682f7e" width ="250">
-<img src = "https://github.com/user-attachments/assets/19e309ac-178c-4aa3-8878-fe5eeb34e9fc" width ="250">
+<img src = "https://github.com/user-attachments/assets/156d1cb7-cc1b-46cd-8788-51b7e357f55b" width ="200">
+<img src = "https://github.com/user-attachments/assets/a48ab80b-db70-4587-bf78-7f1683527421" width ="200">
+<img src = "https://github.com/user-attachments/assets/12e53feb-8122-42a7-9133-fc2019682f7e" width ="200">
+<img src = "https://github.com/user-attachments/assets/19e309ac-178c-4aa3-8878-fe5eeb34e9fc" width ="200">
 </div>
 ## IA
 <div align="center">
