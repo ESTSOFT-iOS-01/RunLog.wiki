@@ -42,7 +42,7 @@
 </details>
 <details>
 <summary>심근웅</summary>
-<li><a href= "" ></a></li>
+<li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-14-디자인-시스템-적용" >디자인 시스템 적용</a></li>
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
