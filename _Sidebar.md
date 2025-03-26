@@ -1,7 +1,7 @@
 # <a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki">Home</a>
 
 ## Info
-<a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki"><strong>🗂 기획 및 설계</strong></a>
+<a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%84%A4%EA%B3%84"><strong>🗂 기획 및 설계</strong></a>
 
 ## Daily
 <details>
