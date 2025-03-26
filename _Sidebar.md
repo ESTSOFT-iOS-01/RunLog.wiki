@@ -1,4 +1,4 @@
-## 🗺 Guide
+# <a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki">Home</a>
 [런로그 위키 가이드](https://github.com/ESTSOFT-iOS-01/RunLog/wiki/RunLog-Wiki-Guide)
 
 <details>
@@ -15,7 +15,6 @@
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2025.-03.-23-(%EC%9D%BC)" > 2025. 03. 23. 스크럼</a></li>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2025.-03.-24-(%EC%9B%94)" > 2025. 03. 24. 스크럼</a></li>
 </details>
-
 <details>
 <summary><h1>🚨 트러블 슈팅</h1></summary>
 <details>
