@@ -11,10 +11,20 @@
 <img src = "https://github.com/user-attachments/assets/19e309ac-178c-4aa3-8878-fe5eeb34e9fc" width ="200">
 </div>
 
-## IA & 기능 명세서
+## IA 
 <div align="center">
 <img src = "https://github.com/user-attachments/assets/0d66c8fd-37a8-43a3-8f0d-8901544d546b" width ="700">
-<img src = "https://github.com/user-attachments/assets/16b7a1df-ab78-4acc-8261-e6c36f924c10" width ="750">
+</div>
+
+## 기능 명세서
+
+  <p>
+    <a href="https://www.notion.so/oreumi/1b6ebaa8982b802099abe4ec6123516c?pvs=4" target="_blank">
+      자세한 기능명세서 보러가기!
+    </a>
+  </p>
+  <div align="center">
+  <img src="https://github.com/user-attachments/assets/16b7a1df-ab78-4acc-8261-e6c36f924c10" width="750">
 </div>
 
 ## 하이파이 디자인
