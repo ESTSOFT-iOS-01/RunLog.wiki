@@ -23,7 +23,10 @@
 <details>
 <summary><strong>김도연</strong></summary>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-18-Repo-vs-Usecase" >Repo vs Usecase</a></li>
+<li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-2025.-03.-23.-%EA%B2%BD%EB%A1%9C%EA%B0%80-%EA%B7%B8%EB%A0%A4%EC%A7%84-%EC%A7%80%EB%8F%84-%EB%B7%B0%EB%A5%BC-%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A1%9C-%EB%B3%80%ED%99%98%ED%95%98%EA%B8%B0" >경로가 그려진 지도 뷰를 이미지로 변환하기</a></li>
 </details>
+
+
 
 <details>
 <summary>도민준</summary>
