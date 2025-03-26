@@ -30,7 +30,7 @@
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-18-바텀시트-커스텀-높이-적용-및-트러블슈팅" >바텀시트 커스텀 높이 적용 및 트러블슈팅</a></li>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-20-테이블-뷰-셀이-아닌-테이블-뷰-프레임의-동적-높이-업데이트에-관한-트러블-슈팅" >테이블 뷰 셀이 아닌 테이블 뷰 프레임의 동적 높이 업데이트에 관한 트러블 슈팅</a></li>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-24-무빙트랙-트러블-슈팅" >무빙트랙 트러블 슈팅</a></li>
-<li><a href= "" ></a></li>
+<li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-25-테이블뷰-didSelectRowAt-업데이트에-관한-트러블-슈팅" >테이블뷰 didSelectRowAt 업데이트에 관한 트러블 슈팅</a></li>
 </details>
 
 <details>
