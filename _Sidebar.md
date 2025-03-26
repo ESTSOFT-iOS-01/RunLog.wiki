@@ -28,7 +28,7 @@
 
 <details>
 <summary>도민준</summary>
-<li><a href= "" ></a></li>
+<li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-18-바텀시트-커스텀-높이-적용-및-트러블슈팅" >바텀시트 커스텀 높이 적용 및 트러블슈팅</a></li>
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
 <li><a href= "" ></a></li>
