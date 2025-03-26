@@ -13,8 +13,8 @@
 
 ## IA & 기능 명세서
 <div align="center">
-<img src = "https://github.com/user-attachments/assets/0d66c8fd-37a8-43a3-8f0d-8901544d546b" width ="500">
-<img src = "https://github.com/user-attachments/assets/16b7a1df-ab78-4acc-8261-e6c36f924c10" width ="500">
+<img src = "https://github.com/user-attachments/assets/0d66c8fd-37a8-43a3-8f0d-8901544d546b" width ="700">
+<img src = "https://github.com/user-attachments/assets/16b7a1df-ab78-4acc-8261-e6c36f924c10" width ="750">
 </div>
 
 ## 하이파이 디자인
