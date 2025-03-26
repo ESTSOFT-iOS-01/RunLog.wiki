@@ -37,6 +37,7 @@
 <summary>신승재</summary>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-Custom-SegmentedControl" >[트러블슈팅] Custom SegmentedControl</a></li>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-Custom-Calendar" >[트러블슈팅] Custom Calendar</a></li>
+<li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-UseCase..-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A3%BC%EC%9E%85-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F" >[트러블슈팅] UseCase.. 의존성 주입 어떻게 해야할까?</a></li>
 </details>
 <details>
 <summary>심근웅</summary>
