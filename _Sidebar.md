@@ -1,8 +1,12 @@
 # <a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki">Home</a>
 [런로그 위키 가이드](https://github.com/ESTSOFT-iOS-01/RunLog/wiki/RunLog-Wiki-Guide)
 
+## Info
+<a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki"><strong>🗂 기획 및 설계</strong></a>
+
+## Daily
 <details>
-<summary><h1>📅 데일리 스크럼</h1></summary>
+<summary><strong>📅 데일리 스크럼</strong></summary>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2025.-03.-14-(%EA%B8%88)" > 2025. 03. 14. 스크럼</a></li>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2025.-03.-15-(%ED%86%A0)" > 2025. 03. 15. 스크럼</a></li>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2025.-03.-16-(%EC%9D%BC)" > 2025. 03. 16. 스크럼</a></li>
@@ -16,7 +20,7 @@
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2025.-03.-24-(%EC%9B%94)" > 2025. 03. 24. 스크럼</a></li>
 </details>
 <details>
-<summary><h1>🚨 트러블 슈팅</h1></summary>
+<summary><strong>🚨 트러블 슈팅</strong></summary>
 <details>
 <summary><strong>김도연</strong></summary>
 <li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-18-Repo-vs-Usecase" >Repo vs Usecase</a></li>
@@ -45,7 +49,6 @@
 <li><a href= "" ></a></li>
 </details>
 </details>
-
 
 
 
