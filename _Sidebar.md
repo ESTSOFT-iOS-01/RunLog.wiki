@@ -20,10 +20,7 @@
 <summary><h1>🚨 트러블 슈팅</h1></summary>
 <details>
 <summary><strong>김도연</strong></summary>
-<li><a href= "" ></a></li>
-<li><a href= "" ></a></li>
-<li><a href= "" ></a></li>
-<li><a href= "" ></a></li>
+<li><a href= "https://github.com/ESTSOFT-iOS-01/RunLog/wiki/%5B트러블슈팅%5D-2025.-03.-18-Repo-vs-Usecase" ></a></li>
 </details>
 
 <details>
